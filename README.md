@@ -20,7 +20,13 @@ Single-player offers original native boss colors, native darker variants, and tw
 - Hold and release Magic to choose its power, with optional rebalanced bottle damage.
 - See the enemy's portrait, name, and remaining health.
 - Use the original player health, magic, and lives display.
-- Versus keeps its original character selection.
+- Choose from the five original Versus fighters and six additional bosses. Use Left/Right for the original roster and Up/Down for bosses. Player 2 can press Start to join a local match.
+
+## Versus update
+
+- Fixed Eve's scrambled artwork and restored the standard selector between CPU battles.
+- Added Ego il Sheep, Mustang, Corvette, Dead Frame II, and both forms of Damned Hellstrike. Bosses use their original colors and face inward on the stage map.
+- Portraits use each fighter's palette. Health bars use the original HUD colors in mixed matches and the closest colors available in player one's palette when both fighters are bosses.
 
 ## Download and installation
 
